@@ -65,11 +65,9 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| 🤖 [**Robô de Sumô Autônomo**](https://github.com/davitorresdev-br/REPO) | Robô para competição de sumô autônomo (projeto integrador) | Arduino, C++ |
-| 🏆 [**Placar Sumô**](https://github.com/davitorresdev-br/REPO) | Placar eletrônico das lutas da Semana das Engenharias | JavaScript |
-| 📢 [**Monitor do Blackboard**](https://github.com/davitorresdev-br/REPO) | Envia os avisos do Blackboard para o canal da turma no WhatsApp | Python, MCP |
+| 🤖 [**Robô de Sumô Autônomo**](https://github.com/davitorresdev-br/robo-sumo) | Robô para competição de sumô autônomo (projeto integrador) | Arduino, C++ |
+| 🏆 [**Placar Sumô**](https://github.com/davitorresdev-br/placar-sumo) | Placar eletrônico das lutas da Semana das Engenharias | JavaScript |
 | 🖨️ [**Sistema de Impressões**](https://github.com/davitorresdev-br/REPO) | Assistente de gestão de impressões e help desk | Python, Flask |
-| 📊 [**AD Visualizer**](https://github.com/davitorresdev-br/REPO) | Painel de visualização de dados do Active Directory | Electron, JS |
 
 ---
 
