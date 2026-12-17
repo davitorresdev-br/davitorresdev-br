@@ -67,7 +67,7 @@
 |---|---|---|
 | 🤖 [**Robô de Sumô Autônomo**](https://github.com/davitorresdev-br/robo-sumo) | Robô para competição de sumô autônomo (projeto integrador) | Arduino, C++ |
 | 🏆 [**Placar Sumô**](https://github.com/davitorresdev-br/placar-sumo) | Placar eletrônico das lutas da Semana das Engenharias | JavaScript |
-| 🖨️ [**Sistema de Impressões**](https://github.com/davitorresdev-br/REPO) | Assistente de gestão de impressões e help desk | Python, Flask |
+| 🖨️ [**Sistema de Impressões**](https://github.com/davitorresdev-br/sistema-impressoes-escolar) | Assistente de gestão de impressões e help desk | Python, Flask |
 
 ---
 
